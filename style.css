@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #34495e;
+}
+
+#output {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: white;
+    line-height: 1.6;
+}
